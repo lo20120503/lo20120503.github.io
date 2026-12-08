@@ -111,3 +111,4 @@ My solution was to read from the VexCODE VR info, and then use my gained knowled
 
 ### What I learned
 
+I learned how to move to points on the grid with different and more complex blocks that work like an x axis and a y axis.
