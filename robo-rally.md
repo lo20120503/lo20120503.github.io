@@ -1,1 +1,11 @@
-
+# Robo Rally
+### Build Process
+We went from a blank table to a working robot with some time given to me and my team. What mattered most for our robot was primarily speed, the faster your robot the faster you do the race. There were some issues we came along. My team learned while building how to screw things in through repetitive trial and error, taking it apart partially and fixing it. **However, we did not really participate for race day, and for unknown reasons I did not hear of.** Brian did a good amount of the robot, and claimed to me that he did a lot of the work, which is what I do believe. Apparently the biggest problem for them was fitting the robots brain and also coding it. One issue they ran into was that the robot had moved as unintended when testing it. It was fixed.
+### What I learned
+I learned how to pick up objects within VEXCode VR on how to pick up cones with the Clawbot with the virtual model given to me. I also learned how to measure for our robot and did a good amount of the measuring work, and had learned how to screw things into the robot correctly without needing an extra pair of hands. 
+### Race Day
+As mentioned in the build process section, we apparently did not participate in the race day. I am unsure why, maybe our robot wasn't good enough by the time it came around. It could have been that most of us were absent, too. But its likely that our robot was not completed in time to participate, and that's just my guess.
+### What I would Improve
+I would Improve my strategy. I didn't do much the days I was there because I focused on fixing it, dealing with the lack of the right materials and also focused on fitting the cords especially. I would try to get my team to help me, or challenge myself and analyze even deeper before changing the structures.
+### Teamwork, and my contributions.
+My role on the team was helping when asked to, getting screws, parts, and holding it for the other person. I also helped with a partial amount of the readjustments. Brian did most of the base, while the rest of us helped him precisely adjust the robots parts. One thing a teammate did to help was Brian, who did a majority of the build. I would try to help prepare for the future of the build instead of the present if I could, and I would hope I'm less absent.
