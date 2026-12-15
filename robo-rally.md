@@ -7,5 +7,5 @@ I learned how to pick up objects within VEXCode VR on how to pick up cones with 
 As mentioned in the build process section, we apparently did not participate in the race day. I am unsure why, maybe our robot wasn't good enough by the time it came around. It could have been that most of us were absent, too. But its likely that our robot was not completed in time to participate, and that's just my guess.
 ### What I would Improve
 I would Improve my strategy. I didn't do much the days I was there because I focused on fixing it, dealing with the lack of the right materials and also focused on fitting the cords especially. I would try to get my team to help me, or challenge myself and analyze even deeper before changing the structures.
-### Teamwork, and my contributions.
+### Teamwork and My contribution
 My role on the team was helping when asked to, getting screws, parts, and holding it for the other person. I also helped with a partial amount of the readjustments. Brian did most of the base, while the rest of us helped him precisely adjust the robots parts. One thing a teammate did to help was Brian, who did a majority of the build. I would try to help prepare for the future of the build instead of the present if I could, and I would hope I'm less absent.
